@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>This site has moved</title>
+<script>
+  // Keep whatever came after the address, so a link to a particular page still lands there.
+  var moved = "https://trialrules-oawc.github.io/";
+  var here = "/trialnode-oawc/";
+  var rest = location.pathname.indexOf(here) === 0 ? location.pathname.slice(here.length) : "";
+  location.replace(moved + rest + location.search + location.hash);
+</script>
+<meta http-equiv="refresh" content="1;url=https://trialrules-oawc.github.io/">
+</head>
+<body style="font-family:system-ui,sans-serif;max-width:34em;margin:4em auto;line-height:1.6">
+<h1>This site has moved</h1>
+<p>TrialRules, which was called TrialNode, is now at
+<a href="https://trialrules-oawc.github.io/">its new address</a>.
+You should get there on your own in a second.</p>
+</body>
+</html>
